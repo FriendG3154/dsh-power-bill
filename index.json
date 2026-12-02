@@ -1,0 +1,76 @@
+{
+    "format":  1,
+    "title":  {
+                  "en":  "Friend Community Plugins",
+                  "zh":  "友邻插件市场"
+              },
+    "description":  {
+                        "en":  "Self-hosted index for DSH community plugins.",
+                        "zh":  "自托管的 DSH 社区插件索引。"
+                    },
+    "metadata":  {
+                     "categories":  {
+                                        "utility":  {
+                                                        "title":  {
+                                                                      "en":  "Utility",
+                                                                      "zh":  "实用工具"
+                                                                  }
+                                                    }
+                                    },
+                     "labels":  {
+
+                                },
+                     "sortKeys":  {
+
+                                  }
+                 },
+    "plugins":  [
+                    {
+                        "name":  "dsh-power-bill",
+                        "title":  {
+                                      "en":  "Power Bill",
+                                      "zh":  "电量电费查询"
+                                  },
+                        "description":  {
+                                            "en":  "Estimates this device\u0027s electricity use since DSH opened (total watts x live CPU utilization) and settles it in CNY.",
+                                            "zh":  "估算本机自打开 DSH 以来的耗电量（设备总瓦数 × 实时利用率），并折算成人民币电费。"
+                                        },
+                        "icon":  "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiI+CiAgPHBhdGggZD0iTTIwLjggMy41IDguNiAyMC4yYy0uNS43IDAgMS42LjggMS42aDYuN2wtMi42IDEwLjFjLS4yLjkuOSAxLjQgMS41LjdsMTIuNC0xNi43Yy41LS43IDAtMS42LS44LTEuNmgtNi44bDIuNS05LjVjLjItLjktLjktMS40LTEuNS0uNXoiIGZpbGw9IiNGNUI5NDIiLz4KICA8cGF0aCBkPSJNMTYuMSAyMS44aC02LjdjLS44IDAtMS4zLS45LS44LTEuNmwxLjMtMS44aDguNGwtMS41IDQuMWMtLjItLjQtLjQtLjctLjctLjd6IiBmaWxsPSIjRTg5MzBDIi8+Cjwvc3ZnPgo=",
+                        "author":  "FriendG3154",
+                        "homepage":  "https://github.com/FriendG3154/dsh-power-bill",
+                        "repository":  {
+                                           "url":  "https://github.com/FriendG3154/dsh-power-bill"
+                                       },
+                        "metadata":  {
+                                         "labels":  [
+
+                                                    ],
+                                         "category":  "utility",
+                                         "sortKeys":  {
+
+                                                      },
+                                         "keywords":  [
+                                                          "power",
+                                                          "electricity",
+                                                          "cny",
+                                                          "耗电",
+                                                          "电费"
+                                                      ]
+                                     },
+                        "versions":  [
+                                         {
+                                             "version":  "0.2.0",
+                                             "publishTimestamp":  1796189490,
+                                             "source":  {
+                                                            "url":  "https://github.com/FriendG3154/dsh-power-bill",
+                                                            "commit":  "bcb17c16790c3f38e5f5f062b64a5f39d67a6eb9",
+                                                            "type":  "git"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "\u003e=0.2.2-rc.5"
+                                                         }
+                                         }
+                                     ]
+                    }
+                ]
+}
