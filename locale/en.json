@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Power Bill",
+    "description": "Estimates this device's electricity use since DSH opened and settles it in Chinese yuan (CNY).",
+    "detail": "docs/DETAIL.md"
+  }
+}
