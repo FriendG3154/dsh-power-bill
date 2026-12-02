@@ -1,0 +1,4 @@
+- insert:
+    - id: power-bill
+      name: 'dsh-power-bill'
+      config: {}
