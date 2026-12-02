@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "电量电费查询",
+    "description": "估算本机自打开 DSH 以来消耗的电量（度），并按电价折算成人民币电费。",
+    "detail": "docs/DETAIL.md"
+  }
+}
